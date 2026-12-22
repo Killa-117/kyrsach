@@ -1,0 +1,29 @@
+Для корректной работы python скриптов необходимо перед началом работы  ввести команду
+python -m pip install -r requirements.txt
+Для корректной работы sql скриптов необходимо установить Ubunt 22.04, Apache NADlib, parquet_fdw,file_fdw
+
+Для корректной работы обоих типов скриптов нужно установить все датасеты, доступные по ссылкам в папках установки
+
+kyrsach
+├──  alfa/
+│   └── alfta.txt
+├──  sber_for_sql_parquet/
+│   └── sber.txt
+├──  python/
+│   | ─ lern.py
+|   ├ ─ python_pred.py
+│   ├── time/
+│   │   ├── time_python_lern.txt
+│   │   ├── times.txt
+|   ├── python_merge/
+|       ├── merge.txt
+|
+│
+├──  sql/
+│   └── lern.sql
+|   ├── sql_pred.sql
+|   ├── time/
+|       ├── sql_time_v2.txt
+|       ├── time_sql_lern.txt
+│
+├── requirements.txt
