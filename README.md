@@ -3,8 +3,8 @@ python -m pip install -r requirements.txt
 Для корректной работы sql скриптов необходимо установить Ubunt 22.04, Apache NADlib, parquet_fdw,file_fdw
 
 Для корректной работы обоих типов скриптов нужно установить все датасеты, доступные по ссылкам в папках установки
-
-kyrsach/
+```
+kyrsach
 ├── alfa/
 │   └── alfta.txt
 ├── sber_for_sql_parquet/
@@ -24,3 +24,4 @@ kyrsach/
 │       ├── sql_time_v2.txt
 │       └── time_sql_lern.txt
 └── requirements.txt
+```
